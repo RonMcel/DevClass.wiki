@@ -5,7 +5,7 @@
 ## Weeks 3 - 5: Create an initial game layout, including rules, layouts etc.
 ## Weeks 6 - 8: Generate app code
 ## Week 9: Testing
-Week 10: User testing
-Week 11: Perform any re-word required
-Week 12: User testing
-Week 13: Release to public
+## Week 10: User testing
+## Week 11: Perform any re-word required
+## Week 12: User testing
+## Week 13: Release to public
